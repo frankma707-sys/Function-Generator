@@ -1,0 +1,26 @@
+# Arduino IDE / build output
+build/
+*.uf2
+*.elf
+*.bin
+*.hex
+
+# KiCad backups and lock files
+*.kicad_pcb-bak
+*-backups/
+*.lck
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
+
+
